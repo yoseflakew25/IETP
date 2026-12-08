@@ -6,7 +6,7 @@
     "serve": "cross-env NODE_ENV=development concurrently \"postcss src/tailwind.css -o public/build/css/tailwind.css --watch\"  \"live-server ./public\"",
     "development": "cross-env NODE_ENV=development postcss src/tailwind.css -o public/build/css/tailwind.css",
     "production": "cross-env NODE_ENV=production postcss src/tailwind.css -o public/build/css/tailwind.css",
-    "start": "node init && npm run serve",
+    "start": "npm run serve",
     "playground": "live-server ./playground",
     "deploy": "gh-pages -d public"
   },
